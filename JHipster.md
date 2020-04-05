@@ -1,0 +1,1 @@
+https://www.jhipster.tech/documentation-archive/v6.8.0/microservices-architecture/

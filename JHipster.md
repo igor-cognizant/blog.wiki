@@ -1,4 +1,4 @@
-https://www.jhipster.tech/
+[**JHipster**](https://www.jhipster.tech/)
 
 1. Install JHipster npm install -g generator-jhipster
 2. Create a new directory and go into it mkdir myApp && cd myApp

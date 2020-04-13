@@ -5,3 +5,5 @@
 * [JSX](https://github.com/igor-cognizant/blog/wiki/JSX)
 * [Axios](https://github.com/igor-cognizant/blog/wiki/Axios)
 * [HATEOAS](https://github.com/igor-cognizant/blog/wiki/HATEOAS)
+### Back-end
+* [Java server side rendering (SSR)](https://github.com/igor-cognizant/blog/wiki/SSR)

@@ -1,17 +1,14 @@
 [React](https://reactjs.org)
 
-JSX:
-
+```
 class HelloEverest extends React.Component {
 
  constructor(props) {
     super(props);
     this.state = { key:value };
   }
-
   componentDidMount() {
   }
-
   componentWillUnmount() {
   }
 
@@ -28,3 +25,4 @@ ReactDOM.render(
   <HelloMessage name="Taylor" />,
   document.getElementById('hello-example')
 );
+```

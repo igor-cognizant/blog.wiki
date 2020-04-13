@@ -1,1 +1,1 @@
-Copyright Everest
+Copyright

@@ -23,3 +23,11 @@ class Clock extends React.Component {
 }
 ```
 
+```
+my_function() {
+    this.setState({
+      date: new Date()
+    });
+  }
+```
+

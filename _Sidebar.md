@@ -7,3 +7,4 @@
 * [HATEOAS](https://github.com/igor-cognizant/blog/wiki/HATEOAS)
 ### Back-end
 * [Java server side rendering (SSR)](https://github.com/igor-cognizant/blog/wiki/SSR)
+### JHipster

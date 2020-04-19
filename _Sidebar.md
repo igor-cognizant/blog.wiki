@@ -10,4 +10,4 @@
 ### JHipster
 * [JHipster](https://github.com/igor-cognizant/blog/wiki/JHipster)
 ### Open API
-* [Swagger](https://github.com/igor-cognizant/blog/wiki/Opnen API)
+* [Swagger](https://github.com/igor-cognizant/blog/wiki/OpenAPI-(Swagger))

@@ -29,3 +29,13 @@ public class CloudDatabaseConfiguration extends AbstractCloudConfig
 public class DatabaseConfiguration {
 ...
 ```
+
+```
+@Primary
+@Profile(JHipsterConstants.SPRING_PROFILE_SWAGGER)
+@Configuration
+@EnableSwagger2WebFlux
+public class SwaggerConfiguration {
+...
+```
+

@@ -17,9 +17,9 @@ run `npm audit fix` to fix them, or `npm audit` for details
 
 Server application generated successfully.  
 Run your Spring Boot application:
-**./gradlew**  
+./gradlew
 
 Client application generated successfully.  
 Start your Webpack development server with:
-**npm start**  
+npm start
 ```

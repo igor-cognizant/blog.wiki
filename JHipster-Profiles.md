@@ -20,3 +20,12 @@ application.yml. -dev, -prod, -tls
 public class CloudDatabaseConfiguration extends AbstractCloudConfig
 ...
 ```
+
+```
+@Configuration
+@EnableReactiveMongoRepositories("com.discover.cardissuer.secured.refund.repository")
+@Profile("!" + JHipsterConstants.SPRING_PROFILE_CLOUD)
+@Import(value = {MongoAutoConfiguration.class, MongoReactiveAutoConfiguration.class})
+public class DatabaseConfiguration {
+...
+```

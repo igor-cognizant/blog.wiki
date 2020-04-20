@@ -13,3 +13,10 @@ JHipster comes with three additional profiles used as switches:
 
 application.yml. -dev, -prod, -tls
 
+```
+@Configuration
+@EnableReactiveMongoRepositories("com.discover.cardissuer.secured.refund.repository")
+@Profile(JHipsterConstants.SPRING_PROFILE_CLOUD)
+public class CloudDatabaseConfiguration extends AbstractCloudConfig
+...
+```

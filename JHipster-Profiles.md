@@ -15,7 +15,7 @@ application.yml. -dev, -prod, -tls
 
 ```
 @Configuration
-@EnableReactiveMongoRepositories("com.discover.cardissuer.secured.refund.repository")
+@EnableReactiveMongoRepositories("com.refund.repository")
 @Profile(JHipsterConstants.SPRING_PROFILE_CLOUD)
 public class CloudDatabaseConfiguration extends AbstractCloudConfig
 ...
@@ -23,7 +23,7 @@ public class CloudDatabaseConfiguration extends AbstractCloudConfig
 
 ```
 @Configuration
-@EnableReactiveMongoRepositories("com.discover.cardissuer.secured.refund.repository")
+@EnableReactiveMongoRepositories("com.refund.repository")
 @Profile("!" + JHipsterConstants.SPRING_PROFILE_CLOUD)
 @Import(value = {MongoAutoConfiguration.class, MongoReactiveAutoConfiguration.class})
 public class DatabaseConfiguration {

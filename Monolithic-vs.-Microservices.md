@@ -35,7 +35,7 @@
      - Eureka/Consul
      - Service mesh
         - Istio
-        - Mulesoft
+        - MuleSoft
      - API managemenet
         - APIGEE 
          

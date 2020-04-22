@@ -1,3 +1,4 @@
+**Upgrading:**
 ```
 1. SOA (Service-oriented architecture):
   WebServices:
@@ -30,6 +31,7 @@
 
 3. Service Registry and Discovery
      - "Hardcoded"
+     - UAA gate <------------------------
      - Eureka/Consul
      - Service mesh
         - Istio
@@ -37,7 +39,10 @@
      - API managemenet
         - APIGEE 
          
-     
-
 ```
-   
+**Degrading:**   
+```
+  Single point of entry for all microservices
+     - == Monolithic
+     - == Single point of failure  
+```

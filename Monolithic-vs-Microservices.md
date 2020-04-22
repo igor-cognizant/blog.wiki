@@ -1,0 +1,30 @@
+1. SOA (Service-oriented architecture):
+  WebServices:
+    - Monolithic:
+        - URI:
+            - end-point_1
+            - end-point_2
+            - ....
+            - end-point_n
+
+    - Microservices:
+         - URI_1
+           - end-point_1.1
+           - end-point_1.2
+
+         - URI_2
+           - end-point_2.1
+           - end-point_2.2
+         - ....
+
+2. Scaling:
+     - Vertical
+         - Monolithic -> MONOLITHIC
+     
+     - Clustering
+         - Monolithic + Monolithic + Monolithic
+
+     - Horizontal
+        - end-point_3 + end-point_3 + ...
+
+3. 

@@ -1,3 +1,4 @@
+```
 1. SOA (Service-oriented architecture):
   WebServices:
     - Monolithic:
@@ -38,5 +39,5 @@
          
      
 
-
+```
    

@@ -43,6 +43,5 @@
 **Degrading:**   
 ```
   Single point of entry for all microservices
-     - == Monolithic
-     - == Single point of failure  
+     - Monolithic == "Single point of failure"  
 ```

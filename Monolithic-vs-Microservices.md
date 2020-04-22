@@ -31,7 +31,7 @@
 
 3. Service Registry and Discovery
      - "Hardcoded"
-     - UAA gate <------------------------
+     - UAA gate <------------------------ here
      - Eureka/Consul
      - Service mesh
         - Istio

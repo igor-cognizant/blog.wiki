@@ -1,7 +1,7 @@
 1. SOA (Service-oriented architecture):
   WebServices:
     - Monolithic:
-        - URI:
+        - URI_1:
             - end-point_1
             - end-point_2
             - ....
@@ -27,4 +27,16 @@
      - Horizontal
         - end-point_3 + end-point_3 + ...
 
-3. 
+3. Service Registry and Discovery
+     - "Hardcoded"
+     - Eureka/Consul
+     - Service mesh
+        - Istio
+        - Mulesoft
+     - API managemenet
+        - APIGEE 
+         
+     
+
+
+   

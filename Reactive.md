@@ -1,4 +1,5 @@
-Spring Data MongoDB has been updated to leverage the reactive programming model introduced in Spring Framework 5.   This was followed by support for reactive data access for NoSQL databases such as MongoDB, Cassandra, and Redis.  
+Spring Data MongoDB has been updated to leverage the reactive programming model introduced in Spring Framework 5.  
+This was followed by support for reactive data access for NoSQL databases such as **MongoDB**, **Cassandra**, and **Redis**.  
 
 
 **Asynchronous Database Access**   

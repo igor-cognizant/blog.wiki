@@ -1,4 +1,8 @@
 use state and other React features without writing a class.
+
+Using hooks removes the need for many abstractions like Higher Order Components (HOC) and render props.  
+They allow you to add functionality to the application without having to change the component hierarchy and without having to encapsulate components.
+
 ```
 import React, { useState } from 'react';
 

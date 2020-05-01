@@ -3,6 +3,8 @@ Run the following command to import this file and generate entities, tests, and 
 
 jhipster import-jdl blog.jdl
 
+You’ll be prompted to overwrite src/main/resources/**config/liquibase/master.xml**.  
+
 blog.jh
 ```
 entity Blog {

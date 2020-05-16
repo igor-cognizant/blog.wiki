@@ -5,3 +5,5 @@
 
 [Spring Integration SFTP Adapter](https://docs.spring.io/spring-integration/reference/html/sftp.html)  
 [example](https://dzone.com/articles/spring-integration-sftp-upload-example-using-key-b)
+
+[Mock](https://dzone.com/articles/spring-integration-mock-0)

@@ -7,6 +7,19 @@ npm i axios babel-cli body-parser express mongoose nodemon react-bootstrap react
 * react-modal lets us create a modal dialog in React.
 * react-router-dom lets us use React router.
 
-[](https://medium.com/coding-crackerjack/spring-boot-and-reactjs-a50367d56521). 
+[Spring Boot+React](https://medium.com/coding-crackerjack/spring-boot-and-reactjs-a50367d56521)
+
+index.js
+```
+import React from 'react';
+import ReactDOM from 'react-dom';
+import { HashRouter } from 'react-router-dom'
+import Routes from './routes'
+ReactDOM.render(
+  <HashRouter>
+    <Routes />
+  </HashRouter>, document.getElementById('root')
+);
+```
 
 

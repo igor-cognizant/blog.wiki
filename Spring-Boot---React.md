@@ -1,3 +1,9 @@
+[react-and-spring-data-rest](https://spring.io/guides/tutorials/react-and-spring-data-rest/)
+
+[Tutorial](https://www.springboottutorial.com/spring-boot-react-full-stack-crud-maven-application)
+
+---
+
 [MERN](https://blog.cloudboost.io/creating-your-first-mern-stack-application-b6604d12e4d3). 
 ```
 npm i axios babel-cli body-parser express mongoose nodemon react-bootstrap react-modal react-router-dom --SAVE

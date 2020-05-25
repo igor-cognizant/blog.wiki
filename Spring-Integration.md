@@ -2,3 +2,7 @@
 
 [labs](https://www.intertech.com/Blog/wp-content/uploads/2014/09/Lab8-Gateways.pdf)
 
+[stream](https://spring.io/blog/2019/10/14/spring-cloud-stream-demystified-and-simplified)
+[functional](https://spring.io/blog/2019/10/17/spring-cloud-stream-functional-and-reactive)
+
+how can we still benefit from all the features of Spring Integration in the world of functional Spring Cloud Stream?

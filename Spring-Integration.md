@@ -12,3 +12,7 @@ how can we still benefit from all the features of Spring Integration in the worl
 * connectors (sources, processors, and sinks) for a variety of middleware technologies including message brokers, storage (relational, non-relational, filesystem);
 * adapters for various network protocols;
 * generic processors that can be customized via Spring Expression Language (SpEL) or scripting.
+
+All starters are named following the convention: 
+```spring-cloud-starter-stream-<type>-<functionality>```
+``` For example spring-cloud-starter-stream-source-file```

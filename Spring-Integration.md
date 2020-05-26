@@ -9,3 +9,6 @@ how can we still benefit from all the features of Spring Integration in the worl
 
 [starters](https://docs.spring.io/spring-cloud-stream-app-starters/docs/Einstein.BUILD-SNAPSHOT/reference/htmlsingle/)
 
+* connectors (sources, processors, and sinks) for a variety of middleware technologies including message brokers, storage (relational, non-relational, filesystem);
+* adapters for various network protocols;
+* generic processors that can be customized via Spring Expression Language (SpEL) or scripting.

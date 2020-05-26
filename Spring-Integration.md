@@ -14,5 +14,10 @@ how can we still benefit from all the features of Spring Integration in the worl
 * generic processors that can be customized via Spring Expression Language (SpEL) or scripting.
 
 All starters are named following the convention: 
-```spring-cloud-starter-stream-<type>-<functionality>```
-``` For example spring-cloud-starter-stream-source-file```
+```
+spring-cloud-starter-stream-<type>-<functionality>
+```
+For example:
+```
+spring-cloud-starter-stream-source-file
+```

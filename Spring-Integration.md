@@ -6,3 +6,6 @@
 [functional](https://spring.io/blog/2019/10/17/spring-cloud-stream-functional-and-reactive)
 
 how can we still benefit from all the features of Spring Integration in the world of functional Spring Cloud Stream?
+
+[starters](https://docs.spring.io/spring-cloud-stream-app-starters/docs/Einstein.BUILD-SNAPSHOT/reference/htmlsingle/)
+

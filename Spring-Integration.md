@@ -1,5 +1,8 @@
 [reference](https://docs.spring.io/spring-integration/docs/current/reference/html/)
 
+Inbound channel adapters are used for one-way integration to bring data into the messaging application.   
+Inbound gateways are used for a bidirectional integration flow, where some other system invokes the messaging application and receives a reply.
+
 [labs](https://www.intertech.com/Blog/wp-content/uploads/2014/09/Lab8-Gateways.pdf)
 
 [stream](https://spring.io/blog/2019/10/14/spring-cloud-stream-demystified-and-simplified)
